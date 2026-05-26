@@ -1,5 +1,8 @@
 import os
-from langchain.prompts import PromptTemplate
+try:
+    from langchain_core.prompts import PromptTemplate
+except ImportError:
+    from langchain.prompts import PromptTemplate
 
 # Prompt template for security incident reporting
 ALERT_PROMPT_TEMPLATE = """
