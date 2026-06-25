@@ -1,6 +1,6 @@
 # AI-Powered Cyber Defense SOC System for Business Security Monitoring
 
-An internship-level, high-fidelity security operations center (SOC) system dashboard that generates synthetic security events, processes logs, runs behavioral anomaly detection using Machine Learning (Isolation Forest), triages alerts based on a compound risk scoring engine, and generates human-readable incident mitigation playbooks using a GenAI Layer (LangChain).
+high-fidelity security operations center (SOC) system dashboard that generates synthetic security events, processes logs, runs behavioral anomaly detection using Machine Learning (Isolation Forest), triages alerts based on a compound risk scoring engine, and generates human-readable incident mitigation playbooks using a GenAI Layer (LangChain).
 
 ---
 
